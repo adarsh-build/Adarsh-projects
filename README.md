@@ -137,6 +137,7 @@ I will keep updating this repository as I solve more problems.
 ## Math
 |  |
 | ------- |
+| [0009-palindrome-number](https://github.com/adarsh-build/Adarsh-projects/tree/master/0009-palindrome-number) |
 | [0070-climbing-stairs](https://github.com/adarsh-build/Adarsh-projects/tree/master/0070-climbing-stairs) |
 | [0166-fraction-to-recurring-decimal](https://github.com/adarsh-build/Adarsh-projects/tree/master/0166-fraction-to-recurring-decimal) |
 | [0227-basic-calculator-ii](https://github.com/adarsh-build/Adarsh-projects/tree/master/0227-basic-calculator-ii) |
